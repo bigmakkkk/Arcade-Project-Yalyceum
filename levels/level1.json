@@ -335,7 +335,7 @@
                 {
                  "name":"type",
                  "type":"string",
-                 "value":"patrol"
+                 "value":"spider"
                 }],
          "type":"objectgroup",
          "visible":true,
