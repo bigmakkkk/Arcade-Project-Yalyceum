@@ -1,5 +1,5 @@
 import arcade
-from settings import SCREEN_WIDTH, SCREEN_HEIGHT, PLAYER_SPEED
+from settings import SCREEN_W, SCREEN_H, PLAYER_SPEED
 import enum
 
 
@@ -35,8 +35,8 @@ class Shadow(arcade.Sprite):
         self.is_walking = False
         self.face_direction = FaceDirection.RIGHT
 
-        self.center_x = SCREEN_WIDTH // 2
-        self.center_y = SCREEN_HEIGHT // 2
+        self.center_x = 24.4836090225564
+        self.center_y = 198.178646616541
 
     def update_animation(self, delta_time):
         if self.is_walking:
@@ -76,7 +76,7 @@ class Shadow(arcade.Sprite):
         elif x > 0:
             self.face_direction = FaceDirection.RIGHT
 
-        self.center_x = max(self.width / 2, min(SCREEN_WIDTH - self.width / 2, self.center_x))
-        self.center_y = max(self.height / 2, min(SCREEN_HEIGHT - self.height / 2, self.center_y))
+        self.center_x = max(self.width / 2, min(SCREEN_W - self.width / 2, self.center_x))
+        self.center_y = max(self.height / 2, min(SCREEN_H - self.height / 2, self.center_y))
 
         self.is_walking = bool(x or y)
