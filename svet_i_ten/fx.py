@@ -24,8 +24,8 @@ class Camera:
         mid_y = sum(s.center_y for s in targets) / len(targets)
 
         cx, cy = self.camera.position
-        cam_x = cx + (mid_x - cx) * self.position_lerp
-        cam_y = cy + (mid_y - cy) * self.position_lerp
+        cam_x = cx + (mid_x - cx) * self.position_lerp ** (delta_time * 60)
+        cam_y = cy + (mid_y - cy) * self.position_lerp ** (delta_time * 60)
 
         max_dist = 0.0
         for i in range(len(targets)):
