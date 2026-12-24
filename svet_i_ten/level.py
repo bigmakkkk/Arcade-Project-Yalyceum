@@ -47,8 +47,7 @@ def load_level(level_number):
         lst = objs.get(name, [])
         return lst[0] if lst else None
 
-    print("P1 start:", _center(first("Start_P1")))
-    print("P2 start:", _center(first("Start_P2")))
+
     if first('Start_P1'):
         x, y = _center(first('Start_P1'))
 
