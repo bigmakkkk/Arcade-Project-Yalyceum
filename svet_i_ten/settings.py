@@ -1,10 +1,18 @@
-SCREEN_W = 1024
-SCREEN_H = 640
+from pathlib import Path
 
-TITLE = 'Свет и Тень'
+BASE_DIR = Path(__file__).parent
+LEVELS_DIR = BASE_DIR / "levels"
+ASSETS_DIR = BASE_DIR / "assets"
+SPRITES_DIR = ASSETS_DIR / "sprites"
+
+SCREEN_W = 1024
+SCREEN_H = 684
+TITLE = "Свет и Тень"
+
+TILE_SCALING = 3.0
+PLAYER_SPEED = 180
 
 GRAVITY = 2
-PLAYER_SPEED = 180
 MOB_SPEED = 50
 
 LIGHT_RADIUS = 10
@@ -17,4 +25,3 @@ ZOOM_LERP = 0.08
 WORLD_W = 2500
 WORLD_H = 1100
 
-TILE_SCALING = 1.0

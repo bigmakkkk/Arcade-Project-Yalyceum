@@ -9,10 +9,10 @@ class FaceDirection(enum.Enum):
 
 
 class Shadow(arcade.Sprite):
-    def __init__(self):
+    def __init__(self, x=None, y=None):
         super().__init__()
 
-        self.scale = 1.0
+        self.scale = 2.75
         self.health = 100
 
         self.speed = PLAYER_SPEED
@@ -35,8 +35,8 @@ class Shadow(arcade.Sprite):
         self.is_walking = False
         self.face_direction = FaceDirection.RIGHT
 
-        self.center_x = 24.4836090225564
-        self.center_y = 198.178646616541
+        self.center_x = x
+        self.center_y = y
 
     def update_animation(self, delta_time):
         if self.is_walking:
